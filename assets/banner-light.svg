@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Krishna Kanhaiya Varshney, AI Systems Engineer">
+<title>Krishna Kanhaiya Varshney, AI Systems Engineer</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e7f4f2"/></linearGradient>
+<linearGradient id="ar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f766e" stop-opacity=".22"/><stop offset="1" stop-color="#0f766e" stop-opacity="0"/></linearGradient>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#dfe7ea"/></pattern>
+<clipPath id="card"><rect width="1200" height="300" rx="18"/></clipPath>
+</defs>
+<style>
+.n{fill:#ffffff;stroke:#0f766e;stroke-width:2.4;animation:b 3.6s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.ln{fill:none;stroke:#0369a1;stroke-width:2.4;stroke-linejoin:round;stroke-dasharray:620;stroke-dashoffset:620;animation:d 9s ease-in-out infinite}
+.ed path{stroke:#b9cfd3;stroke-width:1.6;fill:none}
+@keyframes b{0%,100%{transform:scale(1)}50%{transform:scale(1.25)}}
+@keyframes d{0%{stroke-dashoffset:620}40%,85%{stroke-dashoffset:0}100%{stroke-dashoffset:-620}}
+@media (prefers-reduced-motion:reduce){.n,.ln{animation:none;stroke-dashoffset:0}}
+</style>
+<g clip-path="url(#card)">
+<rect width="1200" height="300" fill="url(#bg)"/>
+<rect x="640" width="560" height="300" fill="url(#dots)"/>
+<polygon points="700,300 700,272 760,262 820,266 880,246 940,250 1000,226 1060,232 1120,204 1180,196 1180,300" fill="url(#ar)"/>
+<polyline class="ln" points="700,272 760,262 820,266 880,246 940,250 1000,226 1060,232 1120,204 1180,196"/>
+<g class="ed"><path id="e0" d="M812 96 L884 178"/><path id="e1" d="M884 178 L968 84"/><path id="e2" d="M968 84 L1046 158"/><path id="e3" d="M1046 158 L1124 78"/><path id="e4" d="M884 178 L1000 238"/><path id="e5" d="M1000 238 L1046 158"/><path id="e6" d="M1046 158 L1118 226"/><path id="e7" d="M858 252 L884 178"/><path id="e8" d="M1000 238 L1118 226"/><path id="e9" d="M812 96 L968 84"/></g>
+<circle r="3.2" fill="#0369a1"><animateMotion dur="3.2s" begin="0.00s" repeatCount="indefinite"><mpath href="#e0" xlink:href="#e0"/></animateMotion></circle><circle r="3.2" fill="#0f766e"><animateMotion dur="3.9s" begin="0.45s" repeatCount="indefinite"><mpath href="#e1" xlink:href="#e1"/></animateMotion></circle><circle r="3.2" fill="#0369a1"><animateMotion dur="4.6s" begin="0.90s" repeatCount="indefinite"><mpath href="#e2" xlink:href="#e2"/></animateMotion></circle><circle r="3.2" fill="#0f766e"><animateMotion dur="5.3s" begin="1.35s" repeatCount="indefinite"><mpath href="#e3" xlink:href="#e3"/></animateMotion></circle><circle r="3.2" fill="#0369a1"><animateMotion dur="3.2s" begin="1.80s" repeatCount="indefinite"><mpath href="#e4" xlink:href="#e4"/></animateMotion></circle><circle r="3.2" fill="#0f766e"><animateMotion dur="3.9s" begin="2.25s" repeatCount="indefinite"><mpath href="#e5" xlink:href="#e5"/></animateMotion></circle><circle r="3.2" fill="#0369a1"><animateMotion dur="4.6s" begin="2.70s" repeatCount="indefinite"><mpath href="#e6" xlink:href="#e6"/></animateMotion></circle><circle r="3.2" fill="#0f766e"><animateMotion dur="5.3s" begin="3.15s" repeatCount="indefinite"><mpath href="#e7" xlink:href="#e7"/></animateMotion></circle><circle r="3.2" fill="#0369a1"><animateMotion dur="3.2s" begin="3.60s" repeatCount="indefinite"><mpath href="#e8" xlink:href="#e8"/></animateMotion></circle><circle r="3.2" fill="#0f766e"><animateMotion dur="3.9s" begin="4.05s" repeatCount="indefinite"><mpath href="#e9" xlink:href="#e9"/></animateMotion></circle>
+<circle class="n" style="animation-delay:0.0s" cx="812" cy="96" r="5"/><circle class="n" style="animation-delay:0.4s" cx="884" cy="178" r="7"/><circle class="n" style="animation-delay:0.8s" cx="968" cy="84" r="5"/><circle class="n" style="animation-delay:1.2s" cx="1046" cy="158" r="7"/><circle class="n" style="animation-delay:1.6s" cx="1124" cy="78" r="5"/><circle class="n" style="animation-delay:2.0s" cx="1000" cy="238" r="5"/><circle class="n" style="animation-delay:2.4s" cx="1118" cy="226" r="5"/><circle class="n" style="animation-delay:2.8s" cx="858" cy="252" r="5"/>
+</g>
+<rect x=".75" y=".75" width="1198.5" height="298.5" rx="17.5" fill="none" stroke="#d0d7de" stroke-width="1.5"/>
+<g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Inter, Arial, sans-serif">
+<rect x="64" y="70" width="44" height="4" rx="2" fill="#0f766e"/>
+<text x="62" y="138" font-size="50" font-weight="700" fill="#1f2328" textLength="640" lengthAdjust="spacing">Krishna Kanhaiya Varshney</text>
+<text x="64" y="182" font-size="23" font-weight="600" fill="#0f766e">AI Systems Engineer · Insurance Intelligence</text>
+<text x="64" y="218" font-size="17" fill="#57606a">LLM + RAG systems · Pricing &amp; portfolio analytics · Decision platforms</text>
+</g>
+</svg>

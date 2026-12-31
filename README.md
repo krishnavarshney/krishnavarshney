@@ -1,266 +1,203 @@
+<!-- Banner, typing line, stack icons and badges are static files in ./assets, so they load fast and can't go down.
+     Stat cards are rebuilt daily into ./profile by .github/workflows/readme-cards.yml.
+     The snake is rebuilt twice a day into the `output` branch by .github/workflows/snake.yaml. -->
 
-<!-- ======================= HERO BANNER ======================= -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+  <img src="./assets/banner-light.svg" width="100%" alt="Krishna Kanhaiya Varshney, AI Systems Engineer: insurance intelligence, LLM + RAG systems, pricing and portfolio analytics, decision platforms">
+</picture>
 
 <p align="center">
-  <img src="./assets/github-header-banner.png" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/typing-dark.svg">
+    <img src="./assets/typing-light.svg" width="640" alt="Building production AI for insurance. LLM + RAG knowledge systems. Rule, pricing and resolution engines. Analytics that explain what changed.">
+  </picture>
 </p>
 
 <p align="center">
-<b>AI Systems Engineer • Insurance Intelligence • RAG & Decision Platforms</b>
+  <a href="https://linkedin.com/in/krishnav123"><img src="./assets/badges/linkedin.svg" height="30" alt="LinkedIn"></a>
+  <a href="https://kkvarshney.streamlit.app"><img src="./assets/badges/portfolio.svg" height="30" alt="Portfolio"></a>
+  <a href="https://kaggle.com/krishvarshney"><img src="./assets/badges/kaggle.svg" height="30" alt="Kaggle"></a>
+  <a href="mailto:krishnavarshney@outlook.com"><img src="./assets/badges/email.svg" height="30" alt="Email"></a>
 </p>
 
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=krishnavarshney&style=for-the-badge" />
-<img src="https://img.shields.io/badge/LLM-RAG-blue?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Domain-Insurance%20AI-darkgreen?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Focus-Decision%20Systems-orange?style=for-the-badge"/>
-</p>
+## About me
 
----
+I'm an AI systems engineer working where insurance, data and software meet. My work usually starts with data an insurance team can't use as it is: vendor feeds that spell one car model three ways, pricing rules buried inside core systems, policy knowledge nobody can search. It ends with a tool that shows its reasoning, like a resolution engine that attaches a confidence score and a pricing-safe flag, a rule engine underwriters change without a release, or an assistant that answers from the documents it was given.
 
-> I build production AI systems that turn messy operational data into decision‑grade tools — resolution engines, insurance intelligence platforms, pricing analytics, and deployable AI applications.
+In my own time I build AI and developer tools in the open. [SmartReq](https://github.com/krishnavarshney/SmartReq) launched on Product Hunt in December 2026.
 
----
+- **Insurance AI:** motor pricing data, make-model-variant resolution, IDV underwriting workflows, RAG over insurance knowledge
+- **Pricing and portfolio analytics:** cohort and GLM-style pipelines, premium computation, dashboards that explain what changed
+- **AI products:** multi-model workspaces, retrieval with citations, local models through Ollama
+- **Engineering:** TypeScript and Python end to end, typed APIs, tests and CI, audit trails by default
 
-# Profile — What Defines My Work
+**How I build**
 
-| Axis | Strength |
-|------|----------|
-| Core Work | Production AI & Analytics Systems |
-| Niche | Insurance Intelligence + Resolution Engines |
-| Architectures | LLM + RAG + Semantic Matching |
-| Modeling | Pricing, Cohort, GLM-style pipelines |
-| Delivery | Deployable, auditable, reproducible |
-| Portfolio | https://kkvarshney.streamlit.app |
-| Contact | krishnavarshney@outlook.com |
+1. **Start from the decision** the tool has to support, not from the model.
+2. **Make the pipeline reproducible** before making it clever.
+3. **Build validation and audit in** from day one.
+4. **Beat an interpretable baseline** before reaching for anything heavier.
+5. **Ship an interface people use**, then add monitoring.
 
----
-
-# What I Build
-
-- AI-driven analytics platforms  
-- Insurance knowledge LLM systems  
-- Resolution & adjudication engines  
-- Pricing & cohort analytics pipelines  
-- Automation & extraction frameworks  
-- Deployable analytical apps  
-- Secure AI backends  
-
----
-
-# Flagship Systems — Selected Work
+## Featured work
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🧠 Pivotal Pro AI
-Enterprise AI Business Intelligence platform  
-AI insights + rule engine + secure backend
+<a href="https://github.com/krishnavarshney/SmartReq"><img src="./assets/projects/smartreq-demo.gif" width="100%" alt="SmartReq demo: a request returns 200 OK, a bulk run of 12 requests flags failures, and the CLI runs the same tests"></a>
 
-**Stack:** NestJS · Prisma · TypeScript · AI proxy
+### [SmartReq](https://github.com/krishnavarshney/SmartReq)
+
+An API client that runs in your browser, keeps your collections in Git and runs the same tests in CI. No account and no sync server.
+
+- Data-driven runs from CSV or JSON, up to 50 in parallel
+- Multi-step flows, OpenAPI contract checks, fuzzing and a mock server built in
+- `npx smartreq run` replays the same tests in CI with JUnit reports
+
+`TypeScript` `React 19` `Node CLI` `PWA`
+
+[Open the app](https://smart-req.vercel.app) · [npm](https://www.npmjs.com/package/smartreq) · [Repo](https://github.com/krishnavarshney/SmartReq)
+
+<a href="https://www.producthunt.com/products/smartreq?utm_source=badge-featured&utm_medium=badge&utm_campaign=badge-smartreq"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1385881&theme=neutral" width="200" alt="SmartReq on Product Hunt"></a>
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🤖 MotorMate AI
-Insurance LLM + RAG knowledge system  
-Semantic search + reranking + private embeddings
+<a href="https://github.com/krishnavarshney/Nexus-AI"><img src="./assets/projects/nexus-ai.jpg" width="100%" alt="Nexus AI building an interactive dashboard, rendered live next to the chat"></a>
 
-**Stack:** Python · LlamaIndex · ChromaDB · Ollama
+### [Nexus AI](https://github.com/krishnavarshney/Nexus-AI)
+
+A multi-model AI workspace where the conversation is the workspace: the model builds live pages, charts your data, reads your files and runs Python.
+
+- Gemini, OpenAI, Anthropic, OpenRouter and local Ollama in one thread
+- Knowledge base with inline citations down to the PDF page
+- Python in the browser through Pyodide, MCP tools, no-code workflows
+
+`TypeScript` `React 19` `Express 5` `Tailwind 4`
+
+[Website](https://krishnavarshney.github.io/Nexus-AI/) · [Repo](https://github.com/krishnavarshney/Nexus-AI)
 
 </td>
 </tr>
-
 <tr>
+<td width="50%" valign="top">
 
-<td width="50%">
+<a href="https://github.com/krishnavarshney/Pivotal-Pro-AI"><img src="./assets/projects/pivotal-pro-ai.jpg" width="100%" alt="Pivotal Pro AI: a page of charts generated from an uploaded spreadsheet"></a>
 
-### 🌐 Intelligent WebCrawler
-Automation & structured extraction engine  
-Dynamic UI interaction + multi-format export
+### [Pivotal Pro AI](https://github.com/krishnavarshney/Pivotal-Pro-AI)
 
-**Stack:** Python · Playwright
+Your spreadsheet, explained. Upload a file, get a page of charts, and see what changed and where.
+
+- Finds big changes, unusual values and which group drove a total
+- 15 chart types, pivots, joins, forecasts and regression
+- The browser does the maths: 100,000 rows pivot in about 0.1 seconds
+
+`TypeScript` `React 19` `NestJS 11` `PostgreSQL`
+
+[Website](https://krishnavarshney.github.io/Pivotal-Pro-AI/) · [Repo](https://github.com/krishnavarshney/Pivotal-Pro-AI)
+
+</td>
+<td width="50%" valign="top">
+
+<img src="./assets/projects/regiq.svg" width="100%" alt="RegIQ: vehicle registration data resolved to a clean, pricing-safe make, model and variant master">
+
+### RegIQ <sub>private</sub>
+
+The operator layer between vehicle-registration vendor feeds and a motor pricing pipeline. It turns free-text make, model, variant and fuel strings into one canonical master entry.
+
+- Bulk ingestion of up to 1,00,000 registration numbers, resumable jobs
+- Resolution engine: normalize, override, exact and fuzzy match, confidence gate
+- Learns from every admin correction; customer API with per-key field mapping
+
+`Next.js 16` `TypeScript` `FastAPI` `Prisma`
 
 </td>
 </tr>
-
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🏢 Workspace AI
-Google Workspace Copilot  
-Conversational workflow automation
+<img src="./assets/projects/motormate.svg" width="100%" alt="MotorMate AI: question, embed, retrieve, rerank, answer">
 
-**Stack:** Next.js · Vercel AI SDK · Postgres
+### MotorMate AI <sub>private</sub>
+
+A conversational assistant for motor insurance knowledge, built on retrieval over a private knowledge hub.
+
+- Semantic search with LlamaIndex and ChromaDB
+- Private embeddings through local Ollama models
+- Cross-encoder reranking, admin roles and usage analytics
+
+`Python` `Flask` `LlamaIndex` `ChromaDB` `Ollama`
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-**Live Apps & Demos →**  
-https://kkvarshney.streamlit.app
+<img src="./assets/projects/premium.svg" width="100%" alt="Premium Computation Engine: masters, rules, test, audit, compute API">
+
+### Premium Computation Engine <sub>private</sub>
+
+A central, transparent rule engine that moves underwriting and pricing logic out of core IT systems, so business users can manage, test and deploy rules without a developer.
+
+- Rating masters and versioned rulesets behind one compute API
+- Every quote carries its audit trail
+- OpenAPI contract and schema-validated payloads
+
+`TypeScript` `React` `Vite` `OpenAPI`
 
 </td>
 </tr>
 </table>
 
----
+### More projects
 
-# Engineering Method
+| Project | What it does | Built with |
+|---|---|---|
+| **MarketXPert** <sub>private</sub> | Ranks NSE F&O stocks by how far and how cleanly they moved today, with order blocks, VWAP and opening range on each chart. Backtests run against costs and random-entry controls. | FastAPI · Next.js 16 |
+| **Motor IDV Deviation Workflow** <sub>private</sub> | Scheduled browser automation and an underwriting console for IDV deviation referrals: extracts the vehicle, looks up market value, applies deterministic rules and routes cases for human review. | Next.js · Supabase · Playwright |
+| [**Next.js Auth + MySQL CRUD**](https://github.com/krishnavarshney/NextJs-Auth-Mysql-CRUD) | Registration, login and session handling with a user dashboard to view, edit and delete users. | Next.js · MySQL |
+| [**Streamlit portfolio**](https://github.com/krishnavarshney/st_portfolio) | The portfolio site with my live apps and demos. | Python · Streamlit |
+| **Data science notebooks** | EDA, feature engineering and models on [flight prices](https://github.com/krishnavarshney/Flight-Price-Prediction), [IPL matches](https://github.com/krishnavarshney/IPL-Data-Analysis), [Olympics history](https://github.com/krishnavarshney/Olympics-history-data) and [sales data](https://github.com/krishnavarshney/Sample-sales-data). | pandas · scikit-learn |
 
-1. Define the decision objective first  
-2. Build a minimal reproducible pipeline  
-3. Add validation and audit layers  
-4. Establish an interpretable baseline  
-5. Deliver usable interface  
-6. Add monitoring hooks  
-
----
-
-# Technology Stack
-
-## Core
+## Tech stack
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,ts,nodejs,nextjs,nestjs,postgres,mysql,docker" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-core-dark.svg">
+    <img src="./assets/stack-core-light.svg" height="116" alt="Python, TypeScript, React, Next.js, Node.js, NestJS, FastAPI, PostgreSQL, MySQL, Prisma, Docker, Vercel, Tailwind CSS, GitHub Actions">
+  </picture>
 </p>
 
-## AI & Data
+**Data and AI**
 
-- pandas  
-- NumPy  
-- scikit-learn  
-- PyTorch  
-- LlamaIndex  
-- ChromaDB  
-- Ollama  
-
----
-
-# Project Cards
-
-<p align="center">
-<a href="https://github.com/krishnavarshney/Pivotal-Pro-AI"><img src="https://gh-card.dev/repos/krishnavarshney/Pivotal-Pro-AI.svg"></a>
-<a href="https://github.com/krishnavarshney/MotorMate-AI"><img src="https://gh-card.dev/repos/krishnavarshney/MotorMate-AI.svg"></a>
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-data-dark.svg">
+    <img src="./assets/stack-data-light.svg" height="52" alt="PyTorch, scikit-learn, pandas, NumPy, Jupyter, Streamlit, Ollama">
+  </picture>
 </p>
 
-<p align="center">
-<a href="https://github.com/krishnavarshney/MotorMate-AI"><img src="https://gh-card.dev/repos/krishnavarshney/Workspace-AI.svg"></a>
-<a href="https://github.com/krishnavarshney/MotorMate-AI"><img src="https://gh-card.dev/repos/krishnavarshney/MMV-Resolution-Engine.svg"></a>
+Also: LlamaIndex, ChromaDB, Playwright, Vercel AI SDK.
+
+## GitHub activity
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/stats-dark.svg">
+    <img src="./profile/stats-light.svg" height="170" alt="GitHub stats">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/top-langs-dark.svg">
+    <img src="./profile/top-langs-light.svg" height="170" alt="Top languages">
+  </picture>
 </p>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/krishnavarshney/krishnavarshney/output/github-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/krishnavarshney/krishnavarshney/output/github-snake.svg" width="100%" alt="Contribution graph being eaten by a snake">
+</picture>
 
-# GitHub Metrics
-
-<!--Github stats Table--> 
-<h2 align="center">📊 Gɪᴛʜᴜʙ Sᴛᴀᴛs 📊</h2>
-
-<table width="100%">
-  <tr>
-    <td width="50%">
-      <h3 align="center"><strong>Gɪᴛʜᴜʙ Sᴛᴀᴛs</strong></h3>
-      <p align="center">
-        <a href="https://github.com/krishnavarshney">
-          <img align="center" src="https://github-readme-stats-xi-seven-23.vercel.app/api?username=krishnavarshney&count_private=true&show_icons=true&theme=nightowl&bg_color=0,000000,441350&title_color=c56a90&text_color=ffffff&rank_icon=github&hide=prs,issues,contribs&show=reviews,prs_merged,prs_merged_percentage" alt="GitHub Stats" />
-        </a>
-      </p>
-    </td>
-    <td width="50%">
-      <h3 align="center"><strong>Sᴛʀᴇᴀᴋ Sᴛᴀᴛs</strong></h3>
-      <p align="center">
-        <a href="https://github.com/krishnavarshney">
-          <img align="center" src="https://github-readme-streak-stats-mu-flame.vercel.app/?user=krishnavarshney&theme=nightowl&background=0,000000,441350&fire=ffeb95&ring=ffeb95&sideNums=ffffff&sideLabels=ffffff&dates=c56a90&currStreakNum=ffffff" alt="Streak Stats" />
-        </a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3 align="center"><strong>Lᴀᴛᴇsᴛ Pʀᴏᴊᴇᴄᴛ</strong></h3>
-      <p align="center">
-        <a href="https://github.com/krishnavarshney/storyblok-mcp-server">
-          <img align="center" width="470" src="https://github-readme-stats-xi-seven-23.vercel.app/api/pin/?username=krishnavarshney&repo=storyblok-mcp-server&theme=nightowl&show_owner=true&bg_color=0,000000,441350&title_color=c56a90&text_color=ffffff" alt="Awesome-Dev-Portfolios" />
-        </a>
-      </p>
-    </td>
-    <td width="50%">
-      <h3 align="center"><strong>Tᴏᴘ Cᴏɴᴛʀɪʙᴜᴛɪᴏɴs</strong></h3>
-      <p align="center">
-        <a href="https://github.com/krishnavarshney">
-          <img align="center" src="https://github-contributor-stats.vercel.app/api?username=krishnavarshney&limit=2&theme=nightowl&show_owner=true&combine_all_yearly_contributions=false&bg_color=0,000000,441350&title_color=c56a90&text_color=ffffff" alt="Top Repo" />
-        </a>
-      </p>
-    </td>
-  </tr>
-</table>
-<br />
-
----
-
-# Contribution Graph
-
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=krishnavarshney"/>
-</p>
-
----
-
-<img src="./assets/Skills_Animation_White.gif">
-
----
-
-# Run Instructions
-
-## Python Apps
-
-```bash
-git clone <repo>
-python -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
-streamlit run app.py
-```
-
-## Next.js Apps
-
-```bash
-pnpm install
-pnpm dev
-```
-
----
-
-# What I’m Best Used For
-
-- RAG + LLM knowledge systems  
-- Insurance analytics & resolution engines  
-- Pricing and cohort modeling pipelines  
-- AI-backed decision tools  
-- Domain logic → working systems  
-
----
-
-# Collaboration Scope
-
-| Area | Engagement |
-|------|------------|
-| AI Platforms | RAG + LLM systems |
-| Insurance Intelligence | Resolution & pricing engines |
-| Analytics Systems | Decision tools & dashboards |
-| Architecture | Pipeline & model governance |
-
----
-
-# Connect
-
-- LinkedIn: https://linkedin.com/in/krishnav123  
-- Kaggle: https://kaggle.com/krishvarshney  
-- Portfolio: https://kkvarshney.streamlit.app  
-- Email: krishnavarshney@outlook.com  
-
----
-
-<p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=80&section=footer"/>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg">
+  <img src="./assets/footer-light.svg" width="100%" alt="">
+</picture>

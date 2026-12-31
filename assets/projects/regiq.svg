@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 720 405" width="720" height="405" role="img" aria-label="RegIQ: Vehicle registration data to a clean, pricing-safe MMV master">
+<title>RegIQ: Vehicle registration data to a clean, pricing-safe MMV master</title>
+<defs>
+<radialGradient id="gl" cx=".85" cy=".1" r=".7"><stop offset="0" stop-color="#10b981" stop-opacity=".28"/><stop offset="1" stop-color="#10b981" stop-opacity="0"/></radialGradient>
+<pattern id="dt" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#1f2937"/></pattern>
+<linearGradient id="tr" x1="0" x2="1"><stop offset="0" stop-color="#10b981"/><stop offset="1" stop-color="#34d399"/></linearGradient>
+</defs>
+<style>
+text{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Inter, Arial, sans-serif}
+.lb{font-size:14px;fill:#9aa6b2}
+.s circle{fill:#0d1117;stroke:#10b981;stroke-width:2.5}
+.s{animation:p 3s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes p{0%,100%{transform:scale(1)}20%{transform:scale(1.3)}40%{transform:scale(1)}}
+.ty{animation:f 9s ease-in-out infinite}.ty2{animation-delay:1.2s}.ty3{animation-delay:2.4s}
+@keyframes f{0%,8%{opacity:0}16%,88%{opacity:1}100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.s,.ty{animation:none;opacity:1}}
+</style>
+<rect width="720" height="405" rx="14" fill="#0d1117"/>
+<rect width="720" height="405" rx="14" fill="url(#dt)"/>
+<rect width="720" height="405" rx="14" fill="url(#gl)"/>
+<text x="40" y="66" font-size="34" font-weight="700" fill="#f0f6fc">RegIQ</text>
+<text x="40" y="98" font-size="17" fill="#34d399">Vehicle registration data to a clean, pricing-safe MMV master</text>
+<g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">
+<rect x="40" y="122" width="640" height="78" rx="9" fill="#161b22" stroke="#30363d"/>
+<text class="ty" x="58" y="148" fill="#c9d1d9">&quot;MARUTI SUZUKI INDIA LTD&quot;</text>
+<text class="ty ty2" x="58" y="170" fill="#34d399">→ Maruti Suzuki · Swift VXI · Petrol</text>
+<text class="ty ty3" x="58" y="191" fill="#8b949e">is_pricing_safe: true</text>
+</g>
+<path d="M60 250 L660 250" stroke="#30363d" stroke-width="3" fill="none"/>
+<path id="tk" d="M60 250 L660 250" stroke="url(#tr)" stroke-width="3" fill="none" stroke-dasharray="600" stroke-dashoffset="600"><animate attributeName="stroke-dashoffset" values="600;0;0;-600" keyTimes="0;.45;.8;1" dur="6s" repeatCount="indefinite"/></path>
+<circle r="5" fill="#34d399"><animateMotion dur="3s" repeatCount="indefinite" path="M60 250 L660 250"/></circle>
+<g class="s" style="animation-delay:0.0s"><circle cx="60" cy="250" r="11"/></g><text x="60" y="288" text-anchor="middle" class="lb">Vendor feed</text><g class="s" style="animation-delay:0.6s"><circle cx="210" cy="250" r="11"/></g><text x="210" y="288" text-anchor="middle" class="lb">Normalize</text><g class="s" style="animation-delay:1.2s"><circle cx="360" cy="250" r="11"/></g><text x="360" y="288" text-anchor="middle" class="lb">Exact + fuzzy</text><g class="s" style="animation-delay:1.8s"><circle cx="510" cy="250" r="11"/></g><text x="510" y="288" text-anchor="middle" class="lb">Confidence gate</text><g class="s" style="animation-delay:2.4s"><circle cx="660" cy="250" r="11"/></g><text x="660" y="288" text-anchor="middle" class="lb">GIC master</text>
+<text x="40" y="372" font-size="14" fill="#8b949e">1,00,000 numbers per upload · admin fixes teach the engine</text>
+<rect x=".75" y=".75" width="718.5" height="403.5" rx="13.5" fill="none" stroke="#30363d" stroke-width="1.5"/>
+</svg>
